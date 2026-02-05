@@ -1,16 +1,11 @@
-# QR Code Studio - Teste para desenvolvedor | Supranet
+# QR Code Studio - Desafio Técnico Supranet
 
+Aplicação moderna para geração e histórico de QR Codes, desenvolvida com Nuxt 4, Bun e Docker.
 
-Este documento contém um assessment técnico para avaliar conhecimentos técnicos para a vaga de desenvolvedor da Supranet. 
+## 🚀 Como Executar
+1. **Build:** `docker build -t qr-code-studio .`
+2. **Rodar:** `docker run -p 3000:3000 qr-code-studio`
+3. **Acessar:** `http://localhost:3000`
 
-
-Leia instrucoes.md para compreender quais são os conceitos fundamentais para este projeto. 
-
-## Observações
-* Tudo que é necessário para rodar um ambiente de desenvolvimento está neste repositório.
-* Faça um fork ou clone o repositório para trabalhar. 
-* Não é necessário fazer deploy para qualquer tipo de ambiente de produção. 
-
-## Instruções
-* Todas as instruções estão no arquivo instrucoes.md
-* No diretório do repositório, rode `docker compose up`. 
+## 🛠️ Tecnologias
+- Nuxt 4, Pinia, TypeScript, Bun e Docker.

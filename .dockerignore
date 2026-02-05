@@ -3,6 +3,11 @@
 .gitignore
 .gitattributes
 
+node_modules
+.nuxt
+.output
+dist
+
 # CI/CD
 .github
 .gitlab-ci.yml
